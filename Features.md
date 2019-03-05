@@ -1,5 +1,5 @@
 <h3>Intended users</h3>
-<p>The intended users for this application are people who want to create their own activity plans with a help of a the application</p>
+<p>The intended users for this application are people who want to create their own activity plans with a help of the application</p>
 <br />
 <h3>Description</h3>
 <table>
